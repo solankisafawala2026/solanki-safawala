@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLANKI SAFAWALA | Royal Wedding</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #fffaf5;
+            color: #3b1020;
+        }
+
+        header {
+            background: #4b1025;
+            color: #d9b66f;
+            padding: 22px 8%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            background: #2b0915;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        .hero {
+            min-height: 520px;
+            background: linear-gradient(#0006, #0008),
+            url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            color: #f4d58d;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #d5ad62;
+            color: #3b1020;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #7b1836;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .service {
+            background: white;
+            border: 1px solid #d5ad62;
+            padding: 30px 15px;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #2b0915;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h2 { font-size: 32px; }
+            nav a { display: inline-block; margin: 7px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SOLANKI SAFAWALA</h1>
+    <p>The Complete Solution of Wedding, Pratishtha & All Function</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <div>
+        <h2>Royal Wedding Experience</h2>
+        <p>Make Your Special Day Grand & Memorable</p>
+        <a class="btn" href="#contact">Contact Us</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2>Welcome to SOLANKI SAFAWALA</h2>
+    <p>We make your wedding and special functions memorable with royal style and traditional elegance.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service"><h3>Royal Safa</h3><p>Traditional royal safa arrangements.</p></div>
+        <div class="service"><h3>Wedding Functions</h3><p>Beautiful wedding celebrations.</p></div>
+        <div class="service"><h3>Pratishtha</h3><p>Special arrangements for ceremonies.</p></div>
+        <div class="service"><h3>All Functions</h3><p>Complete function solutions.</p></div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Royal Wedding Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=700" alt="Wedding decoration">
+        <img src="https://images.unsplash.com/photo-1519225421980-888cbce1b8da?w=700" alt="Wedding celebration">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Hitesh Solanki: 9928689067 | 8005744280</p>
+    <p>Jagdish Solanki: 9821597450</p>
+    <p>Yogesh Solanki: 9867801024</p>
+    <p>Kanjurmarg (W), Mumbai | Desuri, Dist-Pali, Rajasthan</p>
+    <br>
+    <a class="btn" href="https://wa.me/919928689067" target="_blank">Chat on WhatsApp</a>
+</section>
+
+<footer>
+    <h3>SOLANKI SAFAWALA</h3>
+    <p>Royal Style • Traditional Elegance • Memorable Celebrations</p>
+    <p>Instagram: @Solankisafawala</p>
+</footer>
+
+</body>
+</html>
